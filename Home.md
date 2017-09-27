@@ -19,3 +19,8 @@
 5. Open the dev console
 6. Set `app.message` to another value
 7. You should see the new value
+8. Open the `index.js` file and see how we are wiring up Vue
+9. We need to create anything here that we would like to be reactive to changes within our application
+
+## Step 1
+

@@ -25,13 +25,15 @@
 ## Step 1
 
 1. Add the following code block to the `index.html` file under the div
-   	 <ul>
-   	   <li v-on:click="showLongestToReport">Get the violent crime incidents in Fort Lauderdale (Click to find out)
-         <ol>
-           {{message}}
-         </ol>
-       </li>
-   	 </ul>
+```
+<ul>
+	<li v-on:click="showLongestToReport">Get the violent crime incidents in Fort Lauderdale (Click to find out)
+		<ol>
+			{{message}}
+		</ol>
+	</li>
+</ul>
+```
 2. Add the following script reference above the reference to `index.js` in `index.html`
     <script src="https://unpkg.com/vue-resource@1.3.4/dist/vue-resource.min.js"></script>
 3. We're going to leverage the vue http client

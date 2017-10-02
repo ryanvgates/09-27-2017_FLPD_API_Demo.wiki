@@ -72,7 +72,9 @@
 
 1. Open `index.html`
 2. Replace the `<li>...</li>` markup with the following block
-               <li v-for="item in test">
-             Incident #{{ item.incidentid }} offense {{ item.offense }} occured at {{ item.date_occu }} and was reported at {{ item.date_rept }}
-           </li>
+```
+    <li v-for="item in test">
+        Incident #{{ item.incidentid }} offense {{ item.offense }} occured at {{ item.date_occu }} and was reported at {{ item.date_rept }}
+    </li>
+```
 3. This makes it slightly more readable

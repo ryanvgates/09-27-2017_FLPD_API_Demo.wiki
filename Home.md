@@ -56,14 +56,16 @@
 2. Wrap `{{ message }}` in `<li>` and `</li>` tags
 3. Change the text `Get the violent crime incidents in Fort Lauderdale (Click to find out)` to `Top 5 shortest to Report (Click to find out)`
 4. Replace the `get` function success handler with the following block of code
-            var items = response.body;
-        items.sort(function(x, y){
-          function timeToReport(x){
+```
+    var items = response.body;
+    items.sort(function(x, y){
+        function timeToReport(x){
             return new Date(Date.parse(x.date_rept)) - new Date(Date.parse(x.date_occu));
-          };
-          return timeToReport(x) - timeToReport(y);
+        };
+        return timeToReport(x) - timeToReport(y);
         });
-        this.$data.message = items.slice(0,5);
+    this.$data.message = items.slice(0,5);
+```
 5. This will sort the items by time to report and take the 5 shortest incidents
 
 ## Step 3
